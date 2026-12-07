@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=8fe078&height=150&text=welcome!&fontSize=40&descSize=15&fontColor=ffffff&descAlign=33&descAlignY=36&desc=nnmrm's%20github&fontAlign=16&fontAlignY=32&animation=fadeIn)
+
 
 <!--![nnmrm's GitHub stats](https://github-readme-stats.vercel.app/api?username=nnmrm&show_icons=true&theme=transparent)-->
 <div align="center">
